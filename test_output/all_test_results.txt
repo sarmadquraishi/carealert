@@ -1,0 +1,54 @@
+CareAlert test results after clinical redesign
+Date: 2026-12-22
+
+=== flutter test ===
+00:00 +0: loading D:/MC 3/carealert/test/auth_test.dart
+00:00 +0: D:/MC 3/carealert/test/auth_test.dart: PBKDF2 hash is salted and never stores the plain password
+00:00 +1: D:/MC 3/carealert/test/auth_test.dart: PBKDF2 hash is salted and never stores the plain password
+00:00 +2: D:/MC 3/carealert/test/auth_test.dart: PBKDF2 hash is salted and never stores the plain password
+00:00 +3: D:/MC 3/carealert/test/auth_test.dart: PBKDF2 hash is salted and never stores the plain password
+00:00 +4: D:/MC 3/carealert/test/auth_test.dart: PBKDF2 hash is salted and never stores the plain password
+00:02 +5: D:/MC 3/carealert/test/auth_test.dart: PBKDF2 hash is salted and never stores the plain password
+00:02 +6: D:/MC 3/carealert/test/auth_test.dart: PBKDF2 hash is salted and never stores the plain password
+00:02 +7: D:/MC 3/carealert/test/auth_test.dart: PBKDF2 hash is salted and never stores the plain password
+00:02 +8: D:/MC 3/carealert/test/auth_test.dart: PBKDF2 hash is salted and never stores the plain password
+00:02 +9: D:/MC 3/carealert/test/auth_test.dart: register and login work offline against SQLite
+00:04 +10: All tests passed!
+
+=== backend npm test ===
+> carealert-backend@1.0.0 test
+> node --test test/server.test.js
+
+Firebase Admin started with serviceAccountKey.json
+✔ sync insert is idempotent for the same request id (124.2393ms)
+✔ sync update with a stale version returns a conflict (7.3685ms)
+✔ duplicate alert events are ignored (1045.6338ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1755.2252
+
+=== integration_test/notification_nav_test.dart ===
+00:00 +0: notification tap opens emergency details after login
+00:07 +1: (tearDownAll)
+00:08 +1: All tests passed!
+
+=== integration_test/screenshots_test.dart ===
+00:00 +0: capture CareAlert screens
+00:17 +1: (tearDownAll)
+00:17 +2: All tests passed!
+
+=== integration_test/denied_permission_test.dart ===
+Tapped Don’t allow at 540,1461
+00:00 +0: shows a clear message when notification permission is denied
+00:11 +1: (tearDownAll)
+00:11 +2: All tests passed!
+
+=== Real FCM test ===
+See test_output/fcm_real_test.txt
+Foreground, background, and terminated alerts all returned sent=true.
+Each notification tap opened Emergency details for Milo in enclosure A1.

@@ -1,0 +1,35 @@
+CareAlert real FCM test on Android emulator CareAlertEmu
+Date: 2026-12-22
+Firebase project: ass-3-be105
+Android package: com.carealert.carealert
+Backend health: {"ok":true,"firebase":true}
+UI: clinical redesign with Emergency details and Acknowledge
+
+Setup
+- Staff registered and logged in as FcmVet
+- Notification permission allowed
+- FCM token registered with backend
+- Animal Milo created in enclosure A1
+- Vet assigned to Milo
+- Sync finished
+
+Foreground
+POST /api/alerts event_id=ui-fcm-foreground-2
+send_results: sent=true
+Heads-up notification: CareAlert emergency
+Tap opened Emergency details: Milo, enclosure A1, Foreground redesign alert
+
+Background
+App sent to launcher with HOME
+POST /api/alerts event_id=ui-fcm-background-2
+send_results: sent=true
+Tray notification: CareAlert emergency
+Tap opened Emergency details: Milo, enclosure A1, Background redesign alert
+
+Terminated
+App process killed with am kill
+pid after kill: none
+POST /api/alerts event_id=ui-fcm-terminated-2
+send_results: sent=true
+Tray notification: CareAlert emergency
+Tap opened Emergency details: Milo, enclosure A1, Terminated redesign alert

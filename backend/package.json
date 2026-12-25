@@ -1,0 +1,18 @@
+{
+  "name": "carealert-backend",
+  "version": "1.0.0",
+  "description": "CareAlert backend for sync and emergency FCM alerts",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/server.test.js test/rate_limit.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.6",
+    "firebase-admin": "^13.0.2",
+    "uuid": "^11.0.5"
+  }
+}

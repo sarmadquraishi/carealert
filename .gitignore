@@ -1,0 +1,28 @@
+# Secrets. Keep local copies; never commit them.
+.env
+**/.env
+**/google-services.json
+**/serviceAccountKey.json
+**/key.properties
+**/*.jks
+**/*.keystore
+
+# Local backend data and logs
+backend/data.json
+backend/*.log
+backend/node_modules/
+
+# Flutter / Android build output
+carealert/.dart_tool/
+carealert/.flutter-plugins-dependencies
+carealert/build/
+carealert/android/.gradle/
+carealert/android/local.properties
+carealert/android/app/debug/
+carealert/android/app/profile/
+carealert/android/app/release/
+
+# Built APKs and local machine files
+*.apk
+.DS_Store
+Thumbs.db
